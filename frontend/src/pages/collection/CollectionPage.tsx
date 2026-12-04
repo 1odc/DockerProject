@@ -362,14 +362,6 @@ function CollectionPage() {
 
                                 <div className="book-card-actions">
                                     <button
-                                        className="btn-secondary"
-                                        disabled
-                                        title="Editing will be added next"
-                                    >
-                                        Edit
-                                    </button>
-
-                                    <button
                                         className="btn-danger"
                                         onClick={() => handleDelete(book.id)}
                                     >
